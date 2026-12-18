@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; base-uri 'self'; form-action 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Analytics Projects | Evan Pearlman</title>
+  <meta name="description" content="Analytics projects, each written up with the question, data, approach, and findings.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Analytics Projects | Evan Pearlman">
+  <meta property="og:description" content="Analytics projects, each written up with the question, data, approach, and findings.">
+  <meta property="og:url" content="https://evanmikayla.github.io/evan-pearlman-portfolio/analytics.html">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Analytics Projects | Evan Pearlman">
+  <meta name="twitter:description" content="Analytics projects, each written up with the question, data, approach, and findings.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page">
+    <header class="top">
+      <a class="mark" href="index.html">Evan Pearlman</a>
+      <nav aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="process-improvement.html">Process improvement</a>
+        <a href="analytics.html" aria-current="page">Analytics</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <p class="eyebrow">Portfolio</p>
+        <h1>Analytics Projects</h1>
+        <p class="lead">Analytics projects, each written up with the question, data, approach, and findings.</p>
+      </section>
+
+      <!--
+        To add a project: copy _templates/analytics-project.html to a new page in the site root, fill it in,
+        then replace one template card below with a real card:
+        <article class="card">
+          <div class="card-top"><span class="tools">Tools</span><span class="status done">Completed</span></div>
+          <h3>Title</h3>
+          <p class="card-date">Organization · Year</p>
+          <p>Summary.</p>
+          <p class="soon"><a href="page.html">Read the project →</a></p>
+        </article>
+      -->
+      <div class="cards">
+        <article class="card template">
+          <div class="card-top"><span class="tools">Tools</span><span class="status">Planned</span></div>
+          <h3>Project title</h3>
+          <p class="card-date">Organization · Year</p>
+          <p>Short summary of the problem, approach, and result.</p>
+          <p class="soon">Coming soon</p>
+        </article>
+
+        <article class="card template">
+          <div class="card-top"><span class="tools">Tools</span><span class="status">Planned</span></div>
+          <h3>Project title</h3>
+          <p class="card-date">Organization · Year</p>
+          <p>Short summary of the problem, approach, and result.</p>
+          <p class="soon">Coming soon</p>
+        </article>
+      </div>
+    </main>
+
+    <footer>© <span class="year">2026</span> Evan Pearlman · <a href="index.html">Home</a></footer>
+  </div>
+  <script src="main.js"></script>
+</body>
+</html>
